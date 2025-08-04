@@ -1,4 +1,4 @@
-# 🧠 Real-Time Face Recognition System using CNN + OpenCV
+# Real-Time Face Recognition System using CNN + OpenCV
 
 This project implements a **real-time face recognition system** using a **custom-trained Convolutional Neural Network (CNN)** and **OpenCV's Haar cascade** for face detection. The system collects data, preprocesses it, trains a model using Keras, and recognizes faces from a live webcam stream (IP-based).
 
