@@ -45,6 +45,56 @@ This project implements a **real-time face recognition system** using a **custom
 
 ---
 
+## 🧪 How to Test This Project 
+
+### ✅ 1. Clone the Repository
+```bash
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+```
+
+### ✅ 2. Install All Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### ✅ 3. Set Up IP Webcam on Android
+- Install **IP Webcam** app from Google Play Store.
+- Connect your phone and PC to the same Wi-Fi.
+- Open the app and start the server.
+- Note the IP address shown (e.g. `http://192.168.29.34:8080/shot.jpg`).
+- Replace this URL in both `collect_data.py` and `recognize.py`.
+
+### ✅ 4. Collect Your Face Images
+```bash
+python collect_data.py
+```
+- It will open the webcam.
+- Collect 100 face images by showing your face in front of the camera.
+- Images will be saved in the `Images/` folder.
+
+### ✅ 5. Preprocess and Save Data
+```bash
+python consolidated_data.py
+```
+- This will convert images to arrays and save them as `images.p` and `labels.p`.
+
+### ✅ 6. Train the Face Recognition Model
+```bash
+python face_detection.py
+```
+- This script will train a CNN model and save it as `final_model.h5`.
+
+### ✅ 7. Run Real-Time Face Recognition
+```bash
+python recognize.py
+```
+- It will start the webcam.
+- Your face will be recognized in real-time with your name shown on screen.
+- Press `'q'` to exit.
+
+---
+
 ## 📸 Workflow Overview
 
 ### Step 1: Data Collection
@@ -114,50 +164,6 @@ python recognize.py
 
 ---
 
-## 📦 Dependencies
-
-You can install all dependencies using:
-
-```bash
-pip install opencv-python numpy matplotlib scikit-learn tensorflow keras
-```
-
-Or create a `requirements.txt` file with the following content:
-
-```txt
-opencv-python
-numpy
-matplotlib
-scikit-learn
-tensorflow
-keras
-```
-
-Then install everything using:
-
-```bash
-pip install -r requirements.txt
-```
-
-
-You can install all dependencies using:
-
-```bash
-pip install -r requirements.txt
-```
-
-**`requirements.txt`** should include:
-```txt
-opencv-python
-numpy
-matplotlib
-scikit-learn
-tensorflow
-keras
-```
-
----
-
 ## 📱 IP Webcam Setup (Android)
 
 1. Install "IP Webcam" app from Play Store.
@@ -176,60 +182,3 @@ keras
 ## 📃 License
 
 This project is licensed under the MIT License — use it freely for learning, research, and improvement.
-
-
----
-
-## 🧪 How to Test This Project (Step-by-Step)
-
-If someone wants to test this real-time face recognition system, follow the steps below:
-
-### ✅ 1. Clone the Repository
-```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
-```
-
-### ✅ 2. Install All Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### ✅ 3. Set Up IP Webcam on Android
-- Install **IP Webcam** app from Google Play Store.
-- Connect your phone and PC to the same Wi-Fi.
-- Open the app and start the server.
-- Note the IP address shown (e.g. `http://192.168.29.34:8080/shot.jpg`).
-- Replace this URL in both `collect_data.py` and `recognize.py`.
-
-### ✅ 4. Collect Your Face Images
-```bash
-python collect_data.py
-```
-- It will open the webcam.
-- Collect 100 face images by showing your face in front of the camera.
-- Images will be saved in the `Images/` folder.
-
-### ✅ 5. Preprocess and Save Data
-```bash
-python consolidated_data.py
-```
-- This will convert images to arrays and save them as `images.p` and `labels.p`.
-
-### ✅ 6. Train the Face Recognition Model
-```bash
-python face_detection.py
-```
-- This script will train a CNN model and save it as `final_model.h5`.
-
-### ✅ 7. Run Real-Time Face Recognition
-```bash
-python recognize.py
-```
-- It will start the webcam.
-- Your face will be recognized in real-time with your name shown on screen.
-- Press `'q'` to exit.
-
----
-
-✅ That’s it! You have successfully built and tested a real-time face recognition system.
